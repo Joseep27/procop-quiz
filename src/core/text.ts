@@ -1,9 +1,23 @@
 import type { Correction, Difference, Question } from './types.ts';
 // Numbers, Ø and acronyms are semantic tokens; punctuation itself is ignored.
-export const tokens=(s:string):string[] => s.match(/(?:\p{L}\.){2,}|(?:litros|l)\/(?:min|s|h)|[Øø]|[+-]?\d+(?:[.,/]\d+)*(?:[º°%]|\p{L}+)?|[\p{L}\p{M}]+/gu)||[];
+const tokenPattern=/(?:\p{L}\.){2,}|(?:litros|l)\/(?:min|s|h)|[Øø]|[+-]?\d+(?:[.,/]\d+)*(?:[º°%]|\p{L}+)?|[\p{L}\p{M}]+/gu;
+export const tokens=(s:string):string[] => s.match(tokenPattern)||[];
 export const normalizar=(s:string)=>{const n=s.toLocaleLowerCase('es').normalize('NFD').replace(/\p{M}/gu,'');return /\d/.test(n)?n.replace(/(\d),(\d)/g,'$1.$2'):n.replace(/\./g,'');};
 const units=new Set(['mm','cm','m','mts','v','min','litros','kg','km','l','litros/min','l/min','l/s','l/h']);
-export function iniciales(texto:string) {return tokens(texto).map(t=>/\d|[Øø]/u.test(t)||units.has(t.toLowerCase())||/^[A-ZÁÉÍÓÚÑ.]{2,}$/.test(t)?t:t[0]).join(' ');}
+export function iniciales(texto:string) {
+ // Preserve separators from the literal; correction still ignores punctuation.
+ const abreviaturas=new Set([...units,'etc','pág','págs','aprox','núm','ud','uds']);
+ let resultado='',fin=0,anterior='';
+ for(const match of texto.matchAll(tokenPattern)){
+  let separador=texto.slice(fin,match.index);
+  if(!abreviaturas.has(anterior.toLowerCase()))separador=separador.replace(/\.([)\]"»]*)[ \t]+/g,'.$1\n');
+  separador=separador.replace(/[ \t]*([•●▪◦‣])[ \t]*/g,(_match,punto:string,indice:number,original:string)=>`${indice===0||/[\r\n]$/.test(original.slice(0,indice))?'':'\n'}${punto} `);
+  const t=match[0];
+  resultado+=separador+(/\d|[Øø]/u.test(t)||units.has(t.toLowerCase())||/^[A-ZÁÉÍÓÚÑ.]{2,}$/.test(t)?t:t[0]);
+  fin=match.index+t.length;anterior=t;
+ }
+ return (resultado+texto.slice(fin)).replace(/\r\n?/g,'\n').replace(/[ \t]+/g,' ').replace(/ *\n */g,'\n').trim();
+}
 const critical=new Set('no si sin solo siempre nunca mayor menor antes despues agua espuma enfriar enfriados enfriamiento extinguir extincion inflamarse combustible glp gnc gnl tension cerrado cerrada abierta abiertas izquierda derecha delantera trasera norte sur este oeste'.split(' '));
 export function esErrata(a:string,b:string) {
  if(a===b||a.length<6||b.length<6||critical.has(a)||critical.has(b)||/[\dØøº°%/]/.test(a+b)||units.has(a)||units.has(b))return false;

@@ -26,9 +26,21 @@ describe('banco literal y versiones',()=>{
  it('archiva la revisión anterior y conserva ambas',()=>{const merged=fusionarContenido(bank,[{...bank[0],revision:'nueva',texto_literal:'Nuevo literal.'}]);expect(merged).toHaveLength(bank.length+1);expect(merged.find(q=>q.revision==='nueva')?.activo).toBe(true);expect(merged.find(q=>q.revision===bank[0].revision&&q.numero===1&&q.tipo==='PT')?.activo).toBe(false);});
 });
 describe('iniciales',()=>{
- it('incluye todas las palabras, cifras, símbolos y abreviaturas',()=>expect(iniciales('La línea de 45º y Ø 70/45 con GLP y A.T. a 250 litros/min. y 25 mm.')).toBe('L l d 45º y Ø 70/45 c GLP y A.T. a 250 litros/min y 25 mm'));
+ it('incluye todas las palabras, cifras, símbolos y abreviaturas',()=>expect(iniciales('La línea de 45º y Ø 70/45 con GLP y A.T. a 250 litros/min. y 25 mm.')).toBe('L l d 45º y Ø 70/45 c GLP y A.T. a 250 litros/min. y 25 mm.'));
  it('no incorpora comentarios de estudio del PDF',()=>{expect(bank[0].iniciales).not.toContain('→');expect(bank[0].texto_literal).not.toContain('Identificación →');});
- it('funciona con Unicode',()=>expect(iniciales('Ésta es una protección.')).toBe('É e u p'));
+ it('funciona con Unicode',()=>expect(iniciales('Ésta es una protección.')).toBe('É e u p.'));
+ it('conserva comas y puntuación, con cada punto en una línea',()=>{
+  expect(iniciales('Antes de acceder. Instalación presurizada y purgada. Chequeo de la puerta, con guantes.')).toBe('A d a.\nI p y p.\nC d l p, c g.');
+  expect(iniciales('En el acceso: Observar gases (color, presión, pulsaciones).')).toBe('E e a: O g (c, p, p).');
+ });
+ it('conserva las viñetas, guiones y saltos de línea del literal',()=>{
+  expect(iniciales('• Asegurar la entrada.\n• Preparar el equipo, con ERA.')).toBe('• A l e.\n• P e e, c ERA.');
+  expect(iniciales('- Asegurar la entrada\r\n- Preparar el equipo')).toBe('- A l e\n- P e e');
+  expect(iniciales('• Asegurar la entrada. • Preparar el equipo.')).toBe('• A l e.\n• P e e.');
+ });
+ it('no separa decimales, siglas ni abreviaturas como si fueran ítems',()=>{
+  expect(iniciales('A.T. Con Ø 45, a 1,5 m y 2.5 bar. Mantener 50 mts. Siempre atentos, etc. así como al entorno.')).toBe('A.T. C Ø 45, a 1,5 m y 2.5 b.\nM 50 mts. S a, e. a c a e.');
+ });
 });
 describe('alineación',()=>{
  it('ignora mayúsculas tildes y espacios duplicados',()=>expect(corregir('Señalizar y balizar la vía.','  SENALIZAR   Y balizar la VIA!!').errores).toBe(0));
