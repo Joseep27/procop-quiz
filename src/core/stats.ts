@@ -47,7 +47,7 @@ export function crearCola(questions:Question[],attempts:Attempt[],mode:Mode,filt
   result=result.filter(q=>failed.some(a=>intentoCuentaPara(a,questionKey(q))));
  }
  if(mode==='rapido')result.sort((a,b)=>{const score=(q:Question)=>{const p=progreso(q,attempts,now);return (p.fallada?100:0)+(p.pendiente?30:0)+p.fallos*3+(p.ultima?Math.min(30,(now-Date.parse(p.ultima))/dayMs):30);};return score(b)-score(a);});
- else result.sort((a,b)=>a.procop_id.localeCompare(b.procop_id)||(a.tipo===b.tipo?0:a.tipo==='PT'?-1:1)||a.numero-b.numero);
+ else result.sort((a,b)=>a.procop_id.localeCompare(b.procop_id)||(['PT','MS','PR'].indexOf(a.tipo)-['PT','MS','PR'].indexOf(b.tipo))||a.numero-b.numero);
  const frases=new Map<string,Question>();
  for(const q of result){
   const text=textoCompartido(q);
@@ -57,3 +57,4 @@ export function crearCola(questions:Question[],attempts:Attempt[],mode:Mode,filt
  if(mode==='aleatorio'){for(let i=result.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[result[i],result[j]]=[result[j],result[i]];}}
  return result;
 }
+

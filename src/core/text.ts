@@ -57,7 +57,7 @@ export function validarContenido(value:unknown):Question[]{
   if(!v||typeof v!=='object')throw new Error('Pregunta no válida.');
   const q=v as Question;
   for(const k of ['procop_id','procop_nombre','apartado','texto_literal','version_documento','revision'] as const)if(typeof q[k]!=='string'||!q[k].trim())throw new Error(`Falta ${k}.`);
-  if(!['PT','MS'].includes(q.tipo)||!Number.isInteger(q.numero)||q.numero<1||typeof q.activo!=='boolean'||!q.fuente||!Number.isInteger(q.fuente.pagina)||q.fuente.pagina<1||typeof q.fuente.archivo!=='string'||!q.fuente.archivo||!/^[a-f0-9]{64}$/i.test(q.fuente.sha256)||q.texto_literal.length>15000||tokens(q.texto_literal).length>1600)throw new Error('Tipo, número, fuente, hash SHA256 o longitud inválidos.');
+  if(!['PT','MS','PR'].includes(q.tipo)||!Number.isInteger(q.numero)||q.numero<1||typeof q.activo!=='boolean'||!q.fuente||!Number.isInteger(q.fuente.pagina)||(q.fuente.pagina<1&&!(q.fuente.pagina===0&&q.fuente.origen==='usuario'))||typeof q.fuente.archivo!=='string'||!q.fuente.archivo||!/^[a-f0-9]{64}$/i.test(q.fuente.sha256)||q.texto_literal.length>15000||tokens(q.texto_literal).length>1600)throw new Error('Tipo, número, fuente, hash SHA256 o longitud inválidos.');
   if(q.activo){if(activeLogical.has(logicalKey(q)))throw new Error('Solo puede haber una revisión activa por pregunta.');activeLogical.add(logicalKey(q));}
   if(seen.has(questionKey(q)))throw new Error('Versión de pregunta duplicada.');seen.add(questionKey(q));
   return {...q,iniciales:iniciales(q.texto_literal)};
@@ -69,8 +69,9 @@ export function completarBancoLocal(local:Question[],base:Question[]):Question[]
 }
 export function fusionarContenido(base:Question[],incoming:Question[]):Question[]{
  const map=new Map(base.map(q=>[questionKey(q),q]));
- for(const q of incoming){const old=map.get(questionKey(q));if(old&&JSON.stringify([old.procop_id,old.procop_nombre,old.tipo,old.numero,old.apartado,old.texto_literal,old.version_documento,old.revision,old.fuente.archivo,old.fuente.pagina,old.fuente.sha256])!==JSON.stringify([q.procop_id,q.procop_nombre,q.tipo,q.numero,q.apartado,q.texto_literal,q.version_documento,q.revision,q.fuente.archivo,q.fuente.pagina,q.fuente.sha256]))throw new Error(`La versión ${questionKey(q)} ya existe con otro contenido. Incrementa revision.`);map.set(questionKey(q),q);}
+ for(const q of incoming){const old=map.get(questionKey(q));if(old&&JSON.stringify([old.procop_id,old.procop_nombre,old.tipo,old.numero,old.apartado,old.texto_literal,old.version_documento,old.revision,old.fuente.archivo,old.fuente.pagina,old.fuente.sha256,old.fuente.origen])!==JSON.stringify([q.procop_id,q.procop_nombre,q.tipo,q.numero,q.apartado,q.texto_literal,q.version_documento,q.revision,q.fuente.archivo,q.fuente.pagina,q.fuente.sha256,q.fuente.origen]))throw new Error(`La versión ${questionKey(q)} ya existe con otro contenido. Incrementa revision.`);map.set(questionKey(q),q);}
  // Each incoming version replaces the active selection for its logical question. Old versions survive.
  const incomingKeys=new Map(incoming.filter(q=>q.activo).map(q=>[logicalKey(q),questionKey(q)]));
  return [...map.values()].map(q=>({...q,activo:incomingKeys.has(logicalKey(q))?incomingKeys.get(logicalKey(q))===questionKey(q)&&q.activo:q.activo}));
 }
+

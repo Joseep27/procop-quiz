@@ -1,7 +1,7 @@
 export interface Question {
- procop_id:string; procop_nombre:string; tipo:'PT'|'MS'; numero:number; apartado:string;
+ procop_id:string; procop_nombre:string; tipo:'PT'|'MS'|'PR'; numero:number; apartado:string;
  texto_literal:string; iniciales?:string; version_documento:string; revision:string;
- fuente:{archivo:string;pagina:number;sha256:string}; activo:boolean;
+ fuente:{archivo:string;pagina:number;sha256:string;origen?:'usuario'}; activo:boolean;
 }
 export type DiffKind='correcta'|'omitida'|'añadida'|'sustituida'|'errata';
 export interface Difference { tipo:DiffKind; esperada?:string; escrita?:string; indice:number }
@@ -15,3 +15,4 @@ export interface Attempt {
 export interface Annotation { id:string; intento_id:string; indice:number; leve:boolean; fecha:string }
 export type Mode='normal'|'rapido'|'falladas'|'aleatorio';
 export interface StudySession { id:string; cola:Question[]; posicion:number; modo:Mode; borrador:string; inicio:number; ayuda:boolean; pistas:number; resultado:Attempt|null; repeticion_de:string|null; intentos_pregunta:number }
+

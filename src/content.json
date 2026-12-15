@@ -1630,5 +1630,277 @@
       "sha256": "272ebd77d8e2ccc7fbf5cdb651306f3229620bf2b47452d453f155e9ebaa08cc"
     },
     "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "PR",
+    "numero": 1,
+    "apartado": "Problemática",
+    "texto_literal": "La instalación de extinción con tendido de mangueras provoca gran desgaste físico al personal y su montaje es dificultoso y lento. Por lo tanto, en principio, se hará por columna seca, si la hay.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "PR",
+    "numero": 2,
+    "apartado": "Problemática",
+    "texto_literal": "El acceso a la planta del incendio por la escalera del inmueble es lento y con gran desgaste para el personal interviniente. Por lo tanto se accederá por el ascensor de emergencia, si lo hay y ofrece garantías.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "PR",
+    "numero": 3,
+    "apartado": "Problemática",
+    "texto_literal": "Los vehículos de altura, en muchas ocasiones no serán operativos, ni en el rescate ni en la protección de fachada. Por lo tanto, la evacuación de ocupantes se planteará por el interior del inmueble así como la protección de fachada.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "PR",
+    "numero": 4,
+    "apartado": "Problemática",
+    "texto_literal": "Las exigencias hidráulicas serán mayores: hay que prever técnicas e instalaciones hidráulicas al efecto.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "PR",
+    "numero": 5,
+    "apartado": "Problemática",
+    "texto_literal": "La logística, equipo SOS, asistencia sanitaria, etc. para su operatividad y rapidez, puede ser conveniente que esté en un punto intermedio (puesto logístico) cercano al puesto base.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "PR",
+    "numero": 6,
+    "apartado": "Problemática",
+    "texto_literal": "Un incendio de poca magnitud se puede desarrollar rápidamente por las condiciones de ventilación natural.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "PR",
+    "numero": 7,
+    "apartado": "Problemática",
+    "texto_literal": "Un problema o avería en instalación, material, bomba, etc. es de lenta reparación. Se han de prever en la medida de lo posible una segunda instalación de ataque, autobomba, etc.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.03",
+    "procop_nombre": "Incendios industriales",
+    "tipo": "PR",
+    "numero": 1,
+    "apartado": "Problemática",
+    "texto_literal": "Gran diversidad y generalmente cantidad de materiales combustibles. Elevada carga térmica, dificultando las labores de extinción.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.03",
+    "procop_nombre": "Incendios industriales",
+    "tipo": "PR",
+    "numero": 2,
+    "apartado": "Problemática",
+    "texto_literal": "Superficies amplias que dificultan las tareas de salvamento y rescate.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.03",
+    "procop_nombre": "Incendios industriales",
+    "tipo": "PR",
+    "numero": 3,
+    "apartado": "Problemática",
+    "texto_literal": "Posible presencia de combustibles corrosivos y/o tóxicos que dificultan las labores de extinción.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.03",
+    "procop_nombre": "Incendios industriales",
+    "tipo": "PR",
+    "numero": 4,
+    "apartado": "Problemática",
+    "texto_literal": "Frecuente existencia de otros establecimientos industriales colindantes que condicionan la intervención.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.03",
+    "procop_nombre": "Incendios industriales",
+    "tipo": "PR",
+    "numero": 5,
+    "apartado": "Problemática",
+    "texto_literal": "Complejidad general que hace complicada la previsión de su evolución.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.03",
+    "procop_nombre": "Incendios industriales",
+    "tipo": "PR",
+    "numero": 6,
+    "apartado": "Problemática",
+    "texto_literal": "Riesgo de colapso estructural. Como norma general estructuras metálicas y grandes espacios diáfanos. Frecuente utilización de cerramientos prefabricados que en ocasiones no estarán encastrados en pilares metálicos, y cederán más fácilmente a elevadas temperaturas.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.03",
+    "procop_nombre": "Incendios industriales",
+    "tipo": "PR",
+    "numero": 7,
+    "apartado": "Problemática",
+    "texto_literal": "Requerimiento de gran cantidad de agua en la extinción.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.03",
+    "procop_nombre": "Incendios industriales",
+    "tipo": "PR",
+    "numero": 8,
+    "apartado": "Problemática",
+    "texto_literal": "Elevado número de recursos humanos y materiales necesarios para su resolución.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.03",
+    "procop_nombre": "Incendios industriales",
+    "tipo": "PR",
+    "numero": 9,
+    "apartado": "Problemática",
+    "texto_literal": "Servicios frecuentemente de larga duración. Complejidad en la organización de recursos y probable necesidad de relevos.",
+    "version_documento": "Texto aportado por el usuario · 15/12/2026",
+    "revision": "2026-12-15.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.03-6-7.md",
+      "pagina": 0,
+      "sha256": "79a517490126ecc1298c228c41348e4740f1719a4153ff7285b912f9d4c74b3b",
+      "origen": "usuario"
+    },
+    "activo": true
   }
 ]

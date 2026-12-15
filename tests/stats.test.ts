@@ -25,8 +25,8 @@ describe('frases compartidas',()=>{
   const ids=[...new Set(bank.map(q=>q.procop_id))];
   for(const mode of ['normal','aleatorio','rapido'] as const){
    const queue=crearCola(bank,[],mode,{procops:ids,tipo:'ambas'});
-   expect(queue).toHaveLength(75);
-   expect(new Set(queue.map(textoCompartido)).size).toBe(75);
+   expect(queue).toHaveLength(91);
+   expect(new Set(queue.map(textoCompartido)).size).toBe(91);
   }
   const queue=crearCola(bank,[],'normal',filter);
   expect(queue.filter(q=>textoCompartido(q)===textoCompartido(pt))).toEqual([pt]);
@@ -54,7 +54,7 @@ describe('frases compartidas',()=>{
  });
 
  it('cuenta las frases del banco igual que la cola de estudio',()=>{
-  expect(resumenBanco(bank,[])).toEqual({total:75,consolidadas:0,pendientes:75});
+  expect(resumenBanco(bank,[])).toEqual({total:91,consolidadas:0,pendientes:91});
   const records=['2026-11-01','2026-11-02','2026-11-05'].map(day=>attempt(day,{},pt));
   expect(resumenBanco([pt,ms],records,Date.parse('2026-11-06'))).toEqual({total:1,consolidadas:0,pendientes:1});
  });
@@ -69,3 +69,4 @@ describe('frases compartidas',()=>{
   expect(crearCola(bank,[historical,shared],'falladas',filter)).toEqual([pt]);
  });
 });
+

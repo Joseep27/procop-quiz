@@ -1,11 +1,14 @@
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { crearCola } from '../src/core/stats';
 import { describe,it,expect } from 'vitest';
 import data from '../src/content.json';
 import { completarBancoLocal, corregir, esErrata, fusionarContenido, iniciales, normalizar, tokens, validarContenido } from '../src/core/text';
 const bank=validarContenido(data);
 describe('banco literal y versiones',()=>{
- it('102 viñetas con distribución y referencias exactas',()=>{
+ it('118 viñetas con distribución y referencias exactas',()=>{
   const reparto={'1.01':[9,9],'1.02':[6,4],'1.03':[12,12],'1.05':[7,5],'1.06':[9,6],'1.07':[14,9]};
-  expect(bank).toHaveLength(102);
+  expect(bank).toHaveLength(118);
   for(const [id,counts] of Object.entries(reparto)){
    expect(['PT','MS'].map(tipo=>bank.filter(q=>q.procop_id===id&&q.tipo===tipo).length)).toEqual(counts);
   }
@@ -59,4 +62,34 @@ describe('alineación',()=>{
  it('criterios transparentes 100 / 90 / menos de 90',()=>{const ten='uno dos tres cuatro cinco seis siete ocho nueve diez';expect(corregir(ten,ten).resultado).toBe('BIEN');expect(corregir(ten,'uno dos tres cuatro cinco seis siete ocho nueve').resultado).toBe('PARCIAL');expect(corregir(ten,'uno dos tres cuatro cinco seis siete ocho').resultado).toBe('ERROR');});
  it('limita memoria para textos extremos',()=>expect(()=>corregir('a '.repeat(1601),'a')).toThrow(/1600/));
  it('cada respuesta literal del banco da 100%',()=>{for(const q of bank)expect(corregir(q.texto_literal,q.texto_literal).exactitud).toBe(100);});
+});
+
+
+describe('problemática 1.03/6/7',()=>{
+ it('incorpora 9 ítems de 1.03 y 7 de 1.06, dejando 1.07 pendiente',()=>{
+  const queue=crearCola(bank,[],'normal',{procops:['1.03','1.06','1.07'],tipo:'PR'});
+  expect(queue).toHaveLength(16);
+  expect(queue.filter(q=>q.procop_id==='1.03')).toHaveLength(9);
+  expect(queue.filter(q=>q.procop_id==='1.06')).toHaveLength(7);
+  expect(queue.some(q=>q.procop_id==='1.07')).toBe(false);
+  expect(queue[0].texto_literal).toMatch(/^Gran diversidad/);
+  expect(queue.at(-1)?.texto_literal).toContain('segunda instalación de ataque');
+  expect(queue.every(q=>q.iniciales&&q.apartado==='Problemática')).toBe(true);
+ });
+ it('conserva una fuente del usuario verificable, sin atribuir páginas de PDF',()=>{
+  const source=readFileSync('docs/problematica-1.03-6-7.md','utf8');
+  const hash=createHash('sha256').update(source).digest('hex');
+  for(const q of bank.filter(q=>q.tipo==='PR')){
+   expect(source).toContain(q.texto_literal);
+   expect(q.fuente).toMatchObject({origen:'usuario',pagina:0,sha256:hash});
+  }
+  expect(()=>validarContenido([{...bank[0],fuente:{...bank[0].fuente,pagina:0}}])).toThrow();
+ });
+ it('añade problemática a bancos guardados y permite exportar y restaurar el banco',()=>{
+  const previous=bank.filter(q=>q.tipo!=='PR');
+  const updated=completarBancoLocal(previous,bank);
+  expect(updated.filter(q=>q.tipo==='PR')).toHaveLength(16);
+  expect(validarContenido(JSON.parse(JSON.stringify(updated)))).toEqual(updated);
+  expect(completarBancoLocal(updated,bank)).toEqual(updated);
+ });
 });
