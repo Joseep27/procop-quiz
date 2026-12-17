@@ -1902,5 +1902,209 @@
       "origen": "usuario"
     },
     "activo": true
+  },
+  {
+    "procop_id": "1.07",
+    "procop_nombre": "Incendios en sótanos, garajes y bajos comerciales",
+    "tipo": "PR",
+    "numero": 1,
+    "apartado": "Problemática",
+    "texto_literal": "Falta de visibilidad para localizar el foco del incendio y reconocer el entorno.",
+    "version_documento": "Texto aportado por el usuario · 17/12/2026",
+    "revision": "2026-12-17.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.07-3.03.md",
+      "pagina": 0,
+      "sha256": "9707165d56cda16bcb96f134503f958ab2fd70bc017a91cdaf36efcef7eebe64",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.07",
+    "procop_nombre": "Incendios en sótanos, garajes y bajos comerciales",
+    "tipo": "PR",
+    "numero": 2,
+    "apartado": "Problemática",
+    "texto_literal": "Acceso en algunas ocasiones en sentido descendente, en dirección contraria a la salida del humo y las altas temperaturas.",
+    "version_documento": "Texto aportado por el usuario · 17/12/2026",
+    "revision": "2026-12-17.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.07-3.03.md",
+      "pagina": 0,
+      "sha256": "9707165d56cda16bcb96f134503f958ab2fd70bc017a91cdaf36efcef7eebe64",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.07",
+    "procop_nombre": "Incendios en sótanos, garajes y bajos comerciales",
+    "tipo": "PR",
+    "numero": 3,
+    "apartado": "Problemática",
+    "texto_literal": "Salida de gran masa de humo que no se puede controlar.",
+    "version_documento": "Texto aportado por el usuario · 17/12/2026",
+    "revision": "2026-12-17.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.07-3.03.md",
+      "pagina": 0,
+      "sha256": "9707165d56cda16bcb96f134503f958ab2fd70bc017a91cdaf36efcef7eebe64",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.07",
+    "procop_nombre": "Incendios en sótanos, garajes y bajos comerciales",
+    "tipo": "PR",
+    "numero": 4,
+    "apartado": "Problemática",
+    "texto_literal": "Dificultad de localizar víctimas hasta que se haya disipado gran parte del humo.",
+    "version_documento": "Texto aportado por el usuario · 17/12/2026",
+    "revision": "2026-12-17.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.07-3.03.md",
+      "pagina": 0,
+      "sha256": "9707165d56cda16bcb96f134503f958ab2fd70bc017a91cdaf36efcef7eebe64",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.07",
+    "procop_nombre": "Incendios en sótanos, garajes y bajos comerciales",
+    "tipo": "PR",
+    "numero": 5,
+    "apartado": "Problemática",
+    "texto_literal": "Dificultades de desplazamiento por la existencia de vehículos.",
+    "version_documento": "Texto aportado por el usuario · 17/12/2026",
+    "revision": "2026-12-17.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.07-3.03.md",
+      "pagina": 0,
+      "sha256": "9707165d56cda16bcb96f134503f958ab2fd70bc017a91cdaf36efcef7eebe64",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.07",
+    "procop_nombre": "Incendios en sótanos, garajes y bajos comerciales",
+    "tipo": "PR",
+    "numero": 6,
+    "apartado": "Problemática",
+    "texto_literal": "Lentitud en el tiempo de extinción (primero hay que localizar para luego extinguir)",
+    "version_documento": "Texto aportado por el usuario · 17/12/2026",
+    "revision": "2026-12-17.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.07-3.03.md",
+      "pagina": 0,
+      "sha256": "9707165d56cda16bcb96f134503f958ab2fd70bc017a91cdaf36efcef7eebe64",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.07",
+    "procop_nombre": "Incendios en sótanos, garajes y bajos comerciales",
+    "tipo": "PR",
+    "numero": 7,
+    "apartado": "Problemática",
+    "texto_literal": "Aumento de fatiga y estrés en los bomberos.",
+    "version_documento": "Texto aportado por el usuario · 17/12/2026",
+    "revision": "2026-12-17.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.07-3.03.md",
+      "pagina": 0,
+      "sha256": "9707165d56cda16bcb96f134503f958ab2fd70bc017a91cdaf36efcef7eebe64",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.07",
+    "procop_nombre": "Incendios en sótanos, garajes y bajos comerciales",
+    "tipo": "PR",
+    "numero": 8,
+    "apartado": "Problemática",
+    "texto_literal": "Necesidad de realizar relevos rápidos a los bomberos.",
+    "version_documento": "Texto aportado por el usuario · 17/12/2026",
+    "revision": "2026-12-17.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.07-3.03.md",
+      "pagina": 0,
+      "sha256": "9707165d56cda16bcb96f134503f958ab2fd70bc017a91cdaf36efcef7eebe64",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.03",
+    "procop_nombre": "Actuación ante tentativa suicida",
+    "tipo": "PR",
+    "numero": 1,
+    "apartado": "Problemática",
+    "texto_literal": "Dificultad general en la negociación con la PCS debido a la complejidad de la naturaleza de la conducta suicida.",
+    "version_documento": "Texto aportado por el usuario · 17/12/2026",
+    "revision": "2026-12-17.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.07-3.03.md",
+      "pagina": 0,
+      "sha256": "9707165d56cda16bcb96f134503f958ab2fd70bc017a91cdaf36efcef7eebe64",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.03",
+    "procop_nombre": "Actuación ante tentativa suicida",
+    "tipo": "PR",
+    "numero": 2,
+    "apartado": "Problemática",
+    "texto_literal": "Complejidad a la hora de coordinar distintos servicios que pueden verse implicados simultáneamente: bomberos, policía, sanitarios, etc.",
+    "version_documento": "Texto aportado por el usuario · 17/12/2026",
+    "revision": "2026-12-17.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.07-3.03.md",
+      "pagina": 0,
+      "sha256": "9707165d56cda16bcb96f134503f958ab2fd70bc017a91cdaf36efcef7eebe64",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.03",
+    "procop_nombre": "Actuación ante tentativa suicida",
+    "tipo": "PR",
+    "numero": 3,
+    "apartado": "Problemática",
+    "texto_literal": "A diferencia de otro tipo de intervenciones, en actuación ante tentativa suicida, el tiempo generalmente corre en favor del objetivo perseguido en la intervención. Es decir, en la mayoría de los casos, cuanto más tiempo pase, menos probable es la consumación del suicidio.",
+    "version_documento": "Texto aportado por el usuario · 17/12/2026",
+    "revision": "2026-12-17.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.07-3.03.md",
+      "pagina": 0,
+      "sha256": "9707165d56cda16bcb96f134503f958ab2fd70bc017a91cdaf36efcef7eebe64",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.03",
+    "procop_nombre": "Actuación ante tentativa suicida",
+    "tipo": "PR",
+    "numero": 4,
+    "apartado": "Problemática",
+    "texto_literal": "Posibilidad de múltiples riesgos en la intervención dependiendo de la metodología empleada por la PCS para llevar a cabo el acto suicida:\n- Amenaza de precipitación.\n- Fuga de gas.\n- Fármacos.\n- Riesgo eléctrico.\n- Armas.",
+    "version_documento": "Texto aportado por el usuario · 17/12/2026",
+    "revision": "2026-12-17.1",
+    "fuente": {
+      "archivo": "docs/problematica-1.07-3.03.md",
+      "pagina": 0,
+      "sha256": "9707165d56cda16bcb96f134503f958ab2fd70bc017a91cdaf36efcef7eebe64",
+      "origen": "usuario"
+    },
+    "activo": true
   }
 ]

@@ -69,11 +69,11 @@ Cada versión de frase tiene su progreso. Se acredita únicamente el primer inte
 
 Repaso rápido prioriza último resultado fallado, repaso vencido, frecuencia de fallos y antigüedad. Solo falladas incluye cualquier fallo del periodo/sesión elegidos aunque después se haya repetido bien.
 
-## problemática 1.03/6/7
+## Problemática
 
-Bloque de repaso propio con el apartado **PR · Problemática**: 9 ítems de 1.03 y 7 de 1.06. El 1.07 queda pendiente de recibir el texto; no tiene preguntas añadidas. Se accede desde «Repasar problemática» o el filtro «Problemática».
+Bloque de repaso propio con el apartado **PR · Problemática**: 9 ítems de 1.03, 7 de 1.06, 8 de 1.07 y 4 de 3.03. Los cinco riesgos de 3.03 se incluyen en su cuarto ítem. Se accede desde «Repasar problemática» o el filtro «Problemática».
 
-Los textos se han aportado en el chat el 15/12/2026 y se conservan en `docs/problematica-1.03-6-7.md`. Su SHA256 corresponde a ese archivo, `fuente.origen` es `usuario` y `pagina: 0` indica que no hay página de PDF atribuida. Se conservan las palabras y puntuación, uniendo únicamente saltos de línea de maquetación.
+Los textos se han aportado en el chat el 15/12/2026 (`docs/problematica-1.03-6-7.md`) y el 17/12/2026 (`docs/problematica-1.07-3.03.md`). Su SHA256 corresponde a ese archivo, `fuente.origen` es `usuario` y `pagina: 0` indica que no hay página de PDF atribuida. Se conservan las palabras y puntuación, uniendo únicamente saltos de línea de maquetación.
 
 Para un backend ya creado, aplicar también `supabase/migrations/202612150001_problematicas.sql` antes de sincronizar intentos PR.
 

@@ -6,9 +6,9 @@ import data from '../src/content.json';
 import { completarBancoLocal, corregir, esErrata, fusionarContenido, iniciales, normalizar, tokens, validarContenido } from '../src/core/text';
 const bank=validarContenido(data);
 describe('banco literal y versiones',()=>{
- it('118 viñetas con distribución y referencias exactas',()=>{
-  const reparto={'1.01':[9,9],'1.02':[6,4],'1.03':[12,12],'1.05':[7,5],'1.06':[9,6],'1.07':[14,9]};
-  expect(bank).toHaveLength(118);
+ it('130 viñetas con distribución y referencias exactas',()=>{
+  const reparto={'1.01':[9,9],'1.02':[6,4],'1.03':[12,12],'1.05':[7,5],'1.06':[9,6],'1.07':[14,9],'3.03':[0,0]};
+  expect(bank).toHaveLength(130);
   for(const [id,counts] of Object.entries(reparto)){
    expect(['PT','MS'].map(tipo=>bank.filter(q=>q.procop_id===id&&q.tipo===tipo).length)).toEqual(counts);
   }
@@ -65,22 +65,23 @@ describe('alineación',()=>{
 });
 
 
-describe('problemática 1.03/6/7',()=>{
- it('incorpora 9 ítems de 1.03 y 7 de 1.06, dejando 1.07 pendiente',()=>{
-  const queue=crearCola(bank,[],'normal',{procops:['1.03','1.06','1.07'],tipo:'PR'});
-  expect(queue).toHaveLength(16);
+describe('problemática 1.03/1.06/1.07/3.03',()=>{
+ it('incorpora 9 ítems de 1.03, 7 de 1.06, 8 de 1.07 y 4 de 3.03',()=>{
+  const queue=crearCola(bank,[],'normal',{procops:['1.03','1.06','1.07','3.03'],tipo:'PR'});
+  expect(queue).toHaveLength(28);
   expect(queue.filter(q=>q.procop_id==='1.03')).toHaveLength(9);
   expect(queue.filter(q=>q.procop_id==='1.06')).toHaveLength(7);
-  expect(queue.some(q=>q.procop_id==='1.07')).toBe(false);
+  expect(queue.filter(q=>q.procop_id==='1.07')).toHaveLength(8);
+  expect(queue.filter(q=>q.procop_id==='3.03')).toHaveLength(4);
   expect(queue[0].texto_literal).toMatch(/^Gran diversidad/);
-  expect(queue.at(-1)?.texto_literal).toContain('segunda instalación de ataque');
+  expect(queue.at(-1)?.texto_literal.split('\n').slice(1)).toEqual(['- Amenaza de precipitación.','- Fuga de gas.','- Fármacos.','- Riesgo eléctrico.','- Armas.']);
   expect(queue.every(q=>q.iniciales&&q.apartado==='Problemática')).toBe(true);
  });
  it('conserva una fuente del usuario verificable, sin atribuir páginas de PDF',()=>{
-  const source=readFileSync('docs/problematica-1.03-6-7.md','utf8');
-  const hash=createHash('sha256').update(source).digest('hex');
   for(const q of bank.filter(q=>q.tipo==='PR')){
-   expect(source).toContain(q.texto_literal);
+   const source=readFileSync(q.fuente.archivo,'utf8');
+   const hash=createHash('sha256').update(source).digest('hex');
+   expect(source.replace(/\s+/g,' ')).toContain(q.texto_literal.replace(/\s+/g,' '));
    expect(q.fuente).toMatchObject({origen:'usuario',pagina:0,sha256:hash});
   }
   expect(()=>validarContenido([{...bank[0],fuente:{...bank[0].fuente,pagina:0}}])).toThrow();
@@ -88,7 +89,7 @@ describe('problemática 1.03/6/7',()=>{
  it('añade problemática a bancos guardados y permite exportar y restaurar el banco',()=>{
   const previous=bank.filter(q=>q.tipo!=='PR');
   const updated=completarBancoLocal(previous,bank);
-  expect(updated.filter(q=>q.tipo==='PR')).toHaveLength(16);
+  expect(updated.filter(q=>q.tipo==='PR')).toHaveLength(28);
   expect(validarContenido(JSON.parse(JSON.stringify(updated)))).toEqual(updated);
   expect(completarBancoLocal(updated,bank)).toEqual(updated);
  });
