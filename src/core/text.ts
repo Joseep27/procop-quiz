@@ -1,4 +1,4 @@
-import type { Correction, Difference, Question } from './types.ts';
+import { QUESTION_TYPES, type Correction, type Difference, type Question } from './types.ts';
 // Numbers, Ø and acronyms are semantic tokens; punctuation itself is ignored.
 const tokenPattern=/(?:\p{L}\.){2,}|(?:litros|l)\/(?:min|s|h)|[Øø]|[+-]?\d+(?:[.,/]\d+)*(?:[º°%]|\p{L}+)?|[\p{L}\p{M}]+/gu;
 export const tokens=(s:string):string[] => s.match(tokenPattern)||[];
@@ -57,7 +57,7 @@ export function validarContenido(value:unknown):Question[]{
   if(!v||typeof v!=='object')throw new Error('Pregunta no válida.');
   const q=v as Question;
   for(const k of ['procop_id','procop_nombre','apartado','texto_literal','version_documento','revision'] as const)if(typeof q[k]!=='string'||!q[k].trim())throw new Error(`Falta ${k}.`);
-  if(!['PT','MS','PR'].includes(q.tipo)||!Number.isInteger(q.numero)||q.numero<1||typeof q.activo!=='boolean'||!q.fuente||!Number.isInteger(q.fuente.pagina)||(q.fuente.pagina<1&&!(q.fuente.pagina===0&&q.fuente.origen==='usuario'))||typeof q.fuente.archivo!=='string'||!q.fuente.archivo||!/^[a-f0-9]{64}$/i.test(q.fuente.sha256)||q.texto_literal.length>15000||tokens(q.texto_literal).length>1600)throw new Error('Tipo, número, fuente, hash SHA256 o longitud inválidos.');
+  if(!QUESTION_TYPES.includes(q.tipo)||!Number.isInteger(q.numero)||q.numero<1||typeof q.activo!=='boolean'||!q.fuente||!Number.isInteger(q.fuente.pagina)||(q.fuente.pagina<1&&!(q.fuente.pagina===0&&q.fuente.origen==='usuario'))||typeof q.fuente.archivo!=='string'||!q.fuente.archivo||!/^[a-f0-9]{64}$/i.test(q.fuente.sha256)||q.texto_literal.length>15000||tokens(q.texto_literal).length>1600)throw new Error('Tipo, número, fuente, hash SHA256 o longitud inválidos.');
   if(q.activo){if(activeLogical.has(logicalKey(q)))throw new Error('Solo puede haber una revisión activa por pregunta.');activeLogical.add(logicalKey(q));}
   if(seen.has(questionKey(q)))throw new Error('Versión de pregunta duplicada.');seen.add(questionKey(q));
   return {...q,iniciales:iniciales(q.texto_literal)};

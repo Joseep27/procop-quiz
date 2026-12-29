@@ -1,4 +1,4 @@
-import type { Attempt, Mode, Question } from './types.ts';
+import { QUESTION_TYPES, type Attempt, type Mode, type Question } from './types.ts';
 import { questionKey, textoCompartido } from './text.ts';
 export const diaMadrid=(fecha:string|number|Date=Date.now())=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(fecha));
 const dayMs=86400000;
@@ -47,7 +47,7 @@ export function crearCola(questions:Question[],attempts:Attempt[],mode:Mode,filt
   result=result.filter(q=>failed.some(a=>intentoCuentaPara(a,questionKey(q))));
  }
  if(mode==='rapido')result.sort((a,b)=>{const score=(q:Question)=>{const p=progreso(q,attempts,now);return (p.fallada?100:0)+(p.pendiente?30:0)+p.fallos*3+(p.ultima?Math.min(30,(now-Date.parse(p.ultima))/dayMs):30);};return score(b)-score(a);});
- else result.sort((a,b)=>a.procop_id.localeCompare(b.procop_id)||(['PT','MS','PR'].indexOf(a.tipo)-['PT','MS','PR'].indexOf(b.tipo))||a.numero-b.numero);
+ else result.sort((a,b)=>a.procop_id.localeCompare(b.procop_id)||(QUESTION_TYPES.indexOf(a.tipo)-QUESTION_TYPES.indexOf(b.tipo))||a.numero-b.numero);
  const frases=new Map<string,Question>();
  for(const q of result){
   const text=textoCompartido(q);
@@ -55,6 +55,9 @@ export function crearCola(questions:Question[],attempts:Attempt[],mode:Mode,filt
  }
  result=[...frases.values()];
  if(mode==='aleatorio'){for(let i=result.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[result[i],result[j]]=[result[j],result[i]];}}
+ // Keep the selected butrón steps contiguous and in the original sequence, even in random or quick mode.
+ const butrones=result.filter(q=>q.tipo==='BUT').sort((a,b)=>a.numero-b.numero);
+ if(butrones.length){const first=result.findIndex(q=>q.tipo==='BUT');result=result.filter(q=>q.tipo!=='BUT');result.splice(first,0,...butrones);}
  return result;
 }
 

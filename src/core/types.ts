@@ -1,5 +1,7 @@
+export const QUESTION_TYPES = ['PT','MS','PR','SDV','BUT','CON'] as const;
+export type QuestionType = typeof QUESTION_TYPES[number];
 export interface Question {
- procop_id:string; procop_nombre:string; tipo:'PT'|'MS'|'PR'; numero:number; apartado:string;
+ procop_id:string; procop_nombre:string; tipo:QuestionType; numero:number; apartado:string;
  texto_literal:string; iniciales?:string; version_documento:string; revision:string;
  fuente:{archivo:string;pagina:number;sha256:string;origen?:'usuario'}; activo:boolean;
 }

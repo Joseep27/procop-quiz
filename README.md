@@ -77,6 +77,16 @@ Los textos se han aportado en el chat el 15/12/2026 (`docs/problematica-1.03-6-7
 
 Para un backend ya creado, aplicar también `supabase/migrations/202612150001_problematicas.sql` antes de sincronizar intentos PR.
 
+## Anexo V · EGA (PROCOP 1.06)
+
+Tres apartados de recuerdo literal, accesibles desde el inicio o los filtros de estudio:
+
+- **SDV** (9): los síntomas de §8.5.2.1, en el orden de estudio fachada, viento y calor.
+- **BUT** (10): pasos de realización de butrones de §8.5.2.2, en el orden del PROCOP. Se conservan juntos y ordenados incluso en repaso rápido y aleatorio; en solo falladas se mantiene el orden relativo de las seleccionadas.
+- **CON** (5): las cinco conclusiones escogidas por el usuario el 15/12, de §8.5.2.3, en su orden de estudio. Las trece restantes no se incorporan.
+
+Textos cotejados con el PDF municipal 1.2 de febrero de 2025, pp. 34–37; el SHA256 coincide con la versión ya utilizada en el banco. Nuevas claves independientes sin reemplazar PT, MS ni PR; se añaden a los bancos locales existentes. Para un backend configurado, aplicar también `supabase/migrations/20261229111432_ega_anexo_v.sql` antes de sincronizar intentos nuevos.
+
 ## Contenidos y nuevas versiones
 
 `src/content.json` contiene los textos literales, fuente, página y SHA256 del PDF. No incorpora notas manuscritas, recuadros de estudio ni mnemotecnias. Las viñetas no están numeradas en los PDF: `numero` indica su orden. Se conservan «vehiculo», «preveer», «de el», GLP/GNL y los signos del original, sin corrección editorial.

@@ -2106,5 +2106,389 @@
       "origen": "usuario"
     },
     "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "SDV",
+    "numero": 1,
+    "apartado": "8.5.2.1",
+    "texto_literal": "Hilos de humo por grietas y rendijas (laterales de puertas).",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 34,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "SDV",
+    "numero": 2,
+    "apartado": "8.5.2.1",
+    "texto_literal": "Incendio exteriorizado con humos poco espesos, las llamas salen en forma de soplete.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 35,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "SDV",
+    "numero": 3,
+    "apartado": "8.5.2.1",
+    "texto_literal": "No hay horizonte de humos ni colchón de gases.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 35,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "SDV",
+    "numero": 4,
+    "apartado": "8.5.2.1",
+    "texto_literal": "Presencia de viento.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 34,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "SDV",
+    "numero": 5,
+    "apartado": "8.5.2.1",
+    "texto_literal": "Generación de corrientes de convección y flujos internos al realizar maniobras de apertura (Si al abrir se producen corrientes de humo y aire se puede generar I.D.V.)",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 34,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "SDV",
+    "numero": 6,
+    "apartado": "8.5.2.1",
+    "texto_literal": "Mientras no hay corriente el incendio es un incendio de interior normal.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 35,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "SDV",
+    "numero": 7,
+    "apartado": "8.5.2.1",
+    "texto_literal": "Incendio en fase post flashover.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 34,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "SDV",
+    "numero": 8,
+    "apartado": "8.5.2.1",
+    "texto_literal": "Calor y temperaturas muy superiores a otros incendios de interior.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 35,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "SDV",
+    "numero": 9,
+    "apartado": "8.5.2.1",
+    "texto_literal": "La violencia del I.D.V. dependerá de la velocidad del viento y del tamaño de la abertura de entrada de aire.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 35,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "BUT",
+    "numero": 1,
+    "apartado": "8.5.2.2",
+    "texto_literal": "Localizar un tabique que dé al incendio (con la mano o con el visor preferiblemente)",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 36,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "BUT",
+    "numero": 2,
+    "apartado": "8.5.2.2",
+    "texto_literal": "Orientarse para que el tabique que perforamos no vaya a tener succión.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 36,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "BUT",
+    "numero": 3,
+    "apartado": "8.5.2.2",
+    "texto_literal": "Cerrar puertas y ventanas detrás nuestro.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 36,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "BUT",
+    "numero": 4,
+    "apartado": "8.5.2.2",
+    "texto_literal": "Protegerse completamente.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 36,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "BUT",
+    "numero": 5,
+    "apartado": "8.5.2.2",
+    "texto_literal": "Perforar en un lateral del tabique (con un puntero o un cincel).",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 36,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "BUT",
+    "numero": 6,
+    "apartado": "8.5.2.2",
+    "texto_literal": "Si salen los gases desestimar.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 36,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "BUT",
+    "numero": 7,
+    "apartado": "8.5.2.2",
+    "texto_literal": "Si no hay salida o es poco importante perforar tamaño lanza.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 36,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "BUT",
+    "numero": 8,
+    "apartado": "8.5.2.2",
+    "texto_literal": "Proyectar agua (Pulverizada y a chorro) esperar (Cuidado con el vapor avisar de la maniobra al resto del equipo).",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 36,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "BUT",
+    "numero": 9,
+    "apartado": "8.5.2.2",
+    "texto_literal": "Agrandar el hueco para observar.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 36,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "BUT",
+    "numero": 10,
+    "apartado": "8.5.2.2",
+    "texto_literal": "Entrada en el piso cuando esté controlado (no hay prisa).",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 36,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "CON",
+    "numero": 1,
+    "apartado": "8.5.2.3",
+    "texto_literal": "El ataque directo no suele ser posible.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 37,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "CON",
+    "numero": 2,
+    "apartado": "8.5.2.3",
+    "texto_literal": "Considerar los incendios de este tipo de alto riesgo y utilizar, siempre que sea posible, línea de ataque de 45 mm.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 37,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "CON",
+    "numero": 3,
+    "apartado": "8.5.2.3",
+    "texto_literal": "Cuando se ataque desde el exterior hacer salir a todo el personal.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 37,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "CON",
+    "numero": 4,
+    "apartado": "8.5.2.3",
+    "texto_literal": "Evitar el contacto con gases y humos.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 37,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "1.06",
+    "procop_nombre": "Incendios en edificios de gran altura (EGA)",
+    "tipo": "CON",
+    "numero": 5,
+    "apartado": "8.5.2.3",
+    "texto_literal": "Avisar a todo el personal de la situación.",
+    "version_documento": "1.2 · Febrero 2025",
+    "revision": "2026-12-29.1",
+    "fuente": {
+      "archivo": "procop-1-06-intervencion-en-incendios-en-ega_v1-2-pdf.pdf",
+      "pagina": 36,
+      "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
+    },
+    "activo": true
   }
 ]
