@@ -87,6 +87,13 @@ Tres apartados de recuerdo literal, accesibles desde el inicio o los filtros de 
 
 Textos cotejados con el PDF municipal 1.2 de febrero de 2025, pp. 34–37; el SHA256 coincide con la versión ya utilizada en el banco. Nuevas claves independientes sin reemplazar PT, MS ni PR; se añaden a los bancos locales existentes. Para un backend configurado, aplicar también `supabase/migrations/20261229111432_ega_anexo_v.sql` antes de sincronizar intentos nuevos.
 
+## Medidas de seguridad · Accidentes de tráfico (PROCOP 3.01)
+
+- **MS** (8): medidas generales de seguridad en las intervenciones (§6.2).
+- **NT** (5): actuaciones preventivas específicas con vehículos de nuevas tecnologías (§6.2.1), en orden, juntas incluso en rápido y aleatorio.
+
+Texto literal aportado por el usuario el 30/12/2026, documentado en `docs/medidas-seguridad-3.01.md` con SHA256. Se añaden al banco existente sin reemplazar ninguna pregunta ni borrar el historial. Para un backend configurado, aplicar también `supabase/migrations/20261230165500_aatt_medidas.sql` antes de sincronizar intentos NT.
+
 ## Contenidos y nuevas versiones
 
 `src/content.json` contiene los textos literales, fuente, página y SHA256 del PDF. No incorpora notas manuscritas, recuadros de estudio ni mnemotecnias. Las viñetas no están numeradas en los PDF: `numero` indica su orden. Se conservan «vehiculo», «preveer», «de el», GLP/GNL y los signos del original, sin corrección editorial.

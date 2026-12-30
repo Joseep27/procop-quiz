@@ -2490,5 +2490,226 @@
       "sha256": "deb9cb0e772fb12c906fa08cd54b7a3da21246ff099d21fd09052610dd78fa2b"
     },
     "activo": true
+  },
+  {
+    "procop_id": "3.01",
+    "procop_nombre": "Accidentes de tráfico (AATT)",
+    "tipo": "MS",
+    "numero": 1,
+    "apartado": "6.2",
+    "texto_literal": "Realizar un estacionamiento defensivo adecuado para proteger la zona de intervención.",
+    "version_documento": "Texto aportado por el usuario · 30/12/2026",
+    "revision": "2026-12-30.1",
+    "fuente": {
+      "archivo": "docs/medidas-seguridad-3.01.md",
+      "pagina": 0,
+      "sha256": "249400f3a44faa76c477ffe19cb6c96efa552d89bf39a16f9e9e1b11cbff8940",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.01",
+    "procop_nombre": "Accidentes de tráfico (AATT)",
+    "tipo": "MS",
+    "numero": 2,
+    "apartado": "6.2",
+    "texto_literal": "Señalizar y balizar las zonas de trabajo.",
+    "version_documento": "Texto aportado por el usuario · 30/12/2026",
+    "revision": "2026-12-30.1",
+    "fuente": {
+      "archivo": "docs/medidas-seguridad-3.01.md",
+      "pagina": 0,
+      "sha256": "249400f3a44faa76c477ffe19cb6c96efa552d89bf39a16f9e9e1b11cbff8940",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.01",
+    "procop_nombre": "Accidentes de tráfico (AATT)",
+    "tipo": "MS",
+    "numero": 3,
+    "apartado": "6.2",
+    "texto_literal": "Mantener limpia la zona caliente.",
+    "version_documento": "Texto aportado por el usuario · 30/12/2026",
+    "revision": "2026-12-30.1",
+    "fuente": {
+      "archivo": "docs/medidas-seguridad-3.01.md",
+      "pagina": 0,
+      "sha256": "249400f3a44faa76c477ffe19cb6c96efa552d89bf39a16f9e9e1b11cbff8940",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.01",
+    "procop_nombre": "Accidentes de tráfico (AATT)",
+    "tipo": "MS",
+    "numero": 4,
+    "apartado": "6.2",
+    "texto_literal": "Respetar las medidas de seguridad en el manejo de herramientas y materiales.",
+    "version_documento": "Texto aportado por el usuario · 30/12/2026",
+    "revision": "2026-12-30.1",
+    "fuente": {
+      "archivo": "docs/medidas-seguridad-3.01.md",
+      "pagina": 0,
+      "sha256": "249400f3a44faa76c477ffe19cb6c96efa552d89bf39a16f9e9e1b11cbff8940",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.01",
+    "procop_nombre": "Accidentes de tráfico (AATT)",
+    "tipo": "MS",
+    "numero": 5,
+    "apartado": "6.2",
+    "texto_literal": "Uso continuo de gafas de protección.",
+    "version_documento": "Texto aportado por el usuario · 30/12/2026",
+    "revision": "2026-12-30.1",
+    "fuente": {
+      "archivo": "docs/medidas-seguridad-3.01.md",
+      "pagina": 0,
+      "sha256": "249400f3a44faa76c477ffe19cb6c96efa552d89bf39a16f9e9e1b11cbff8940",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.01",
+    "procop_nombre": "Accidentes de tráfico (AATT)",
+    "tipo": "MS",
+    "numero": 6,
+    "apartado": "6.2",
+    "texto_literal": "Uso de mascarilla buco-nasal en el tratamiento de cristales.",
+    "version_documento": "Texto aportado por el usuario · 30/12/2026",
+    "revision": "2026-12-30.1",
+    "fuente": {
+      "archivo": "docs/medidas-seguridad-3.01.md",
+      "pagina": 0,
+      "sha256": "249400f3a44faa76c477ffe19cb6c96efa552d89bf39a16f9e9e1b11cbff8940",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.01",
+    "procop_nombre": "Accidentes de tráfico (AATT)",
+    "tipo": "MS",
+    "numero": 7,
+    "apartado": "6.2",
+    "texto_literal": "Uso de protectores blandos en zonas de riesgo.",
+    "version_documento": "Texto aportado por el usuario · 30/12/2026",
+    "revision": "2026-12-30.1",
+    "fuente": {
+      "archivo": "docs/medidas-seguridad-3.01.md",
+      "pagina": 0,
+      "sha256": "249400f3a44faa76c477ffe19cb6c96efa552d89bf39a16f9e9e1b11cbff8940",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.01",
+    "procop_nombre": "Accidentes de tráfico (AATT)",
+    "tipo": "MS",
+    "numero": 8,
+    "apartado": "6.2",
+    "texto_literal": "Uso del protector duro en el trabajo con herramientas.",
+    "version_documento": "Texto aportado por el usuario · 30/12/2026",
+    "revision": "2026-12-30.1",
+    "fuente": {
+      "archivo": "docs/medidas-seguridad-3.01.md",
+      "pagina": 0,
+      "sha256": "249400f3a44faa76c477ffe19cb6c96efa552d89bf39a16f9e9e1b11cbff8940",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.01",
+    "procop_nombre": "Accidentes de tráfico (AATT)",
+    "tipo": "NT",
+    "numero": 1,
+    "apartado": "6.2.1",
+    "texto_literal": "Presionar el botón STOP en el cuadro de mandos. El anagrama del botón puede variar según modelos. Esto pararía el motor si los sistemas de seguridad no hubiesen actuado.",
+    "version_documento": "Texto aportado por el usuario · 30/12/2026",
+    "revision": "2026-12-30.1",
+    "fuente": {
+      "archivo": "docs/medidas-seguridad-3.01.md",
+      "pagina": 0,
+      "sha256": "249400f3a44faa76c477ffe19cb6c96efa552d89bf39a16f9e9e1b11cbff8940",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.01",
+    "procop_nombre": "Accidentes de tráfico (AATT)",
+    "tipo": "NT",
+    "numero": 2,
+    "apartado": "6.2.1",
+    "texto_literal": "Colocar la palanca de cambios en posición PARKING o presionar el botón (P) del cuadro de mandos, para poder retirar la llave de contacto.",
+    "version_documento": "Texto aportado por el usuario · 30/12/2026",
+    "revision": "2026-12-30.1",
+    "fuente": {
+      "archivo": "docs/medidas-seguridad-3.01.md",
+      "pagina": 0,
+      "sha256": "249400f3a44faa76c477ffe19cb6c96efa552d89bf39a16f9e9e1b11cbff8940",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.01",
+    "procop_nombre": "Accidentes de tráfico (AATT)",
+    "tipo": "NT",
+    "numero": 3,
+    "apartado": "6.2.1",
+    "texto_literal": "Retirar la llave de contacto. Alejarla al menos 5m, en el caso de llave inteligente con control remoto.",
+    "version_documento": "Texto aportado por el usuario · 30/12/2026",
+    "revision": "2026-12-30.1",
+    "fuente": {
+      "archivo": "docs/medidas-seguridad-3.01.md",
+      "pagina": 0,
+      "sha256": "249400f3a44faa76c477ffe19cb6c96efa552d89bf39a16f9e9e1b11cbff8940",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.01",
+    "procop_nombre": "Accidentes de tráfico (AATT)",
+    "tipo": "NT",
+    "numero": 4,
+    "apartado": "6.2.1",
+    "texto_literal": "Desconectar la batería convencional 12V.",
+    "version_documento": "Texto aportado por el usuario · 30/12/2026",
+    "revision": "2026-12-30.1",
+    "fuente": {
+      "archivo": "docs/medidas-seguridad-3.01.md",
+      "pagina": 0,
+      "sha256": "249400f3a44faa76c477ffe19cb6c96efa552d89bf39a16f9e9e1b11cbff8940",
+      "origen": "usuario"
+    },
+    "activo": true
+  },
+  {
+    "procop_id": "3.01",
+    "procop_nombre": "Accidentes de tráfico (AATT)",
+    "tipo": "NT",
+    "numero": 5,
+    "apartado": "6.2.1",
+    "texto_literal": "Desconectar el fusible de la batería HV (alta tensión).",
+    "version_documento": "Texto aportado por el usuario · 30/12/2026",
+    "revision": "2026-12-30.1",
+    "fuente": {
+      "archivo": "docs/medidas-seguridad-3.01.md",
+      "pagina": 0,
+      "sha256": "249400f3a44faa76c477ffe19cb6c96efa552d89bf39a16f9e9e1b11cbff8940",
+      "origen": "usuario"
+    },
+    "activo": true
   }
 ]

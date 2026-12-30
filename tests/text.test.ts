@@ -6,9 +6,9 @@ import data from '../src/content.json';
 import { completarBancoLocal, corregir, esErrata, fusionarContenido, iniciales, normalizar, tokens, validarContenido } from '../src/core/text';
 const bank=validarContenido(data);
 describe('banco literal y versiones',()=>{
- it('154 ítems con distribución y referencias exactas',()=>{
-  const reparto={'1.01':[9,9],'1.02':[6,4],'1.03':[12,12],'1.05':[7,5],'1.06':[9,6],'1.07':[14,9],'3.03':[0,0]};
-  expect(bank).toHaveLength(154);
+ it('167 ítems con distribución y referencias exactas',()=>{
+  const reparto={'1.01':[9,9],'1.02':[6,4],'1.03':[12,12],'1.05':[7,5],'1.06':[9,6],'1.07':[14,9],'3.01':[0,8],'3.03':[0,0]};
+  expect(bank).toHaveLength(167);
   for(const [id,counts] of Object.entries(reparto)){
    expect(['PT','MS'].map(tipo=>bank.filter(q=>q.procop_id===id&&q.tipo===tipo).length)).toEqual(counts);
   }

@@ -55,9 +55,11 @@ export function crearCola(questions:Question[],attempts:Attempt[],mode:Mode,filt
  }
  result=[...frases.values()];
  if(mode==='aleatorio'){for(let i=result.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[result[i],result[j]]=[result[j],result[i]];}}
- // Keep the selected butrón steps contiguous and in the original sequence, even in random or quick mode.
- const butrones=result.filter(q=>q.tipo==='BUT').sort((a,b)=>a.numero-b.numero);
- if(butrones.length){const first=result.findIndex(q=>q.tipo==='BUT');result=result.filter(q=>q.tipo!=='BUT');result.splice(first,0,...butrones);}
+ // Keep selected ordered procedural steps contiguous and in sequence, even in random/quick mode.
+ for(const type of ['BUT','NT'] as const){
+  const steps=result.filter(q=>q.tipo===type).sort((a,b)=>a.numero-b.numero);
+  if(steps.length){const first=result.findIndex(q=>q.tipo===type);result=result.filter(q=>q.tipo!==type);result.splice(first,0,...steps);}
+ }
  return result;
 }
 
